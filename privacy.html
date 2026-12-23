@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#153c2e">
+  <title>Privacy &amp; Disclaimer | Sai Ayurved Chikitsalay</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Noto+Sans+Devanagari:wght@400;600&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>
+          <strong data-i18n="brandName">SAI AYURVED</strong>
+          <small data-i18n="brandSub">CHIKITSALAY · JALGAON</small>
+        </span>
+      </a>
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Select language">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="mr">मराठी</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+        </div>
+        <a class="button button-small" href="index.html" data-i18n="backHome">Back to website</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container privacy-main">
+      <div class="eyebrow"><span></span> <em style="font-style:normal" data-i18n="eyebrow">IMPORTANT INFORMATION</em></div>
+      <h1 data-i18n="title">Privacy &amp; medical disclaimer</h1>
+
+      <h2 data-i18n="h1">Website and appointment requests</h2>
+      <p data-i18n="p1">This is a static informational website. It does not operate a patient account, medical-record database or online payment system. The appointment form prepares a message and opens WhatsApp; the website itself does not save your form entries. Only your selected language preference is saved locally in your browser. When you continue to WhatsApp, your message is handled by WhatsApp under its own terms and privacy practices.</p>
+
+      <h2 data-i18n="h2">Information to avoid sharing</h2>
+      <p data-i18n="p2">Please do not submit medical reports, prescriptions, identity documents, detailed symptoms or other sensitive health information through the website FAQ assistant or appointment form. For a clinical consultation, Dr. Vikas Patil’s clinic will guide you on appropriate communication.</p>
+
+      <h2 data-i18n="h3">Automated FAQ assistant</h2>
+      <p data-i18n="p3">The 24/7 assistant is a simple rules-based FAQ tool. It is not a generative AI doctor, does not review medical records, cannot diagnose, recommend medicines or prescribe treatment, and may not understand every question. It is not monitored by a doctor and is not an emergency service.</p>
+
+      <h2 data-i18n="h4">Medical disclaimer</h2>
+      <p data-i18n="p4">Website content is for general education and clinic information only. It is not a substitute for an individual examination, diagnosis, treatment plan or advice from a qualified healthcare professional. Do not start, stop or change prescribed medicines or treatment based on website content. Traditional or complementary care must not delay urgent or necessary medical treatment.</p>
+
+      <h2 data-i18n="h5">Appointments, hours and consultation fee</h2>
+      <p data-i18n="p5">The clinic operates Monday to Saturday, 8:00 AM to 10:00 PM, and is closed on Sundays (weekly off). The standard consultation fee is ₹200; procedure charges (such as Panchakarma, Shirodhara or Basti) are confirmed after individual assessment. Submitting an appointment request does not create a confirmed booking until the clinic confirms the date and time. Video consultations are subject to practitioner availability, applicable telemedicine requirements, consent and suitable clinical assessment.</p>
+
+      <h2 data-i18n="h6">Contact</h2>
+      <p data-i18n-html="p6">Sai Ayurved Chikitsalay<br>26, Tagore Nagar, near Bhaskar Market, Jalgaon, Maharashtra, India<br>Hours: Mon–Sat, 8:00 AM – 10:00 PM (Sunday Closed)<br>Phone / WhatsApp: +91 93569 66488<br>Email: vikaspatil1966@gmail.com</p>
+
+      <p class="micro-note" data-i18n="note">This is a starter privacy and disclaimer page, not a legal compliance certification. The clinic should review and approve it for applicable medical, telemedicine and privacy requirements.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
+      <span>© <span id="year"></span> <span data-i18n="footerName">Sai Ayurved Chikitsalay</span></span>
+      <a href="index.html" style="color:#dce7dc" data-i18n="homeLink">Home</a>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const STORAGE_KEY = 'sai_ayurved_lang';
+      const dict = {
+        en: {
+          brandName: 'SAI AYURVED',
+          brandSub: 'CHIKITSALAY · JALGAON',
+          backHome: 'Back to website',
+          eyebrow: 'IMPORTANT INFORMATION',
+          title: 'Privacy & medical disclaimer',
+          h1: 'Website and appointment requests',
+          p1: 'This is a static informational website. It does not operate a patient account, medical-record database or online payment system. The appointment form prepares a message and opens WhatsApp; the website itself does not save your form entries. Only your selected language preference is saved locally in your browser. When you continue to WhatsApp, your message is handled by WhatsApp under its own terms and privacy practices.',
+          h2: 'Information to avoid sharing',
+          p2: 'Please do not submit medical reports, prescriptions, identity documents, detailed symptoms or other sensitive health information through the website FAQ assistant or appointment form. For a clinical consultation, Dr. Vikas Patil’s clinic will guide you on appropriate communication.',
+          h3: 'Automated FAQ assistant',
+          p3: 'The 24/7 assistant is a simple rules-based FAQ tool. It is not a generative AI doctor, does not review medical records, cannot diagnose, recommend medicines or prescribe treatment, and may not understand every question. It is not monitored by a doctor and is not an emergency service.',
+          h4: 'Medical disclaimer',
+          p4: 'Website content is for general education and clinic information only. It is not a substitute for an individual examination, diagnosis, treatment plan or advice from a qualified healthcare professional. Do not start, stop or change prescribed medicines or treatment based on website content. Traditional or complementary care must not delay urgent or necessary medical treatment.',
+          h5: 'Appointments, hours and consultation fee',
+          p5: 'The clinic operates Monday to Saturday, 8:00 AM to 10:00 PM, and is closed on Sundays (weekly off). The standard consultation fee is ₹200; procedure charges (such as Panchakarma, Shirodhara or Basti) are confirmed after individual assessment. Submitting an appointment request does not create a confirmed booking until the clinic confirms the date and time. Video consultations are subject to practitioner availability, applicable telemedicine requirements, consent and suitable clinical assessment.',
+          h6: 'Contact',
+          p6: 'Sai Ayurved Chikitsalay<br>26, Tagore Nagar, near Bhaskar Market, Jalgaon, Maharashtra, India<br>Hours: Mon–Sat, 8:00 AM – 10:00 PM (Sunday Closed)<br>Phone / WhatsApp: +91 93569 66488<br>Email: vikaspatil1966@gmail.com',
+          note: 'This is a starter privacy and disclaimer page, not a legal compliance certification. The clinic should review and approve it for applicable medical, telemedicine and privacy requirements.',
+          footerName: 'Sai Ayurved Chikitsalay',
+          homeLink: 'Home'
+        },
+        mr: {
+          brandName: 'साई आयुर्वेद',
+          brandSub: 'चिकित्सालय · जळगाव',
+          backHome: 'वेबसाइटवर परत जा',
+          eyebrow: 'महत्त्वाची माहिती',
+          title: 'गोपनीयता व वैद्यकीय अस्वीकरण',
+          h1: 'वेबसाइट आणि अपॉइंटमेंट विनंत्या',
+          p1: 'ही एक स्टॅटिक माहितीपूर्ण वेबसाइट आहे. येथे रुग्णांचे खाते, वैद्यकीय नोंदींचा डेटाबेस किंवा ऑनलाइन पेमेंट प्रणाली नाही. अपॉइंटमेंट फॉर्म केवळ WhatsApp संदेश तयार करतो; ही वेबसाइट तुमचा फॉर्म डेटा साठवत नाही. फक्त तुमची निवडलेली भाषा ब्राउझरमध्ये जतन केली जाते.',
+          h2: 'कोणती माहिती शेअर करू नये',
+          p2: 'कृपया वेबसाइटच्या FAQ सहाय्यकात किंवा अपॉइंटमेंट फॉर्ममध्ये मेडिकल रिपोर्ट, प्रिस्क्रिप्शन, ओळखपत्रे किंवा संवेदनशील आरोग्य माहिती टाकू नका.',
+          h3: 'स्वयंचलित FAQ सहाय्यक',
+          p3: '२४/७ सहाय्यक हे केवळ सामान्य प्रश्नांसाठीचे साधे साधन आहे. हा डॉक्टर नाही, निदान करू शकत नाही, औषधे सुचवू शकत नाही आणि आपत्कालीन सेवा नाही.',
+          h4: 'वैद्यकीय अस्वीकरण',
+          p4: 'वेबसाइटवरील माहिती केवळ सामान्य आरोग्य शिक्षणासाठी आहे; ती डॉक्टरांच्या प्रत्यक्ष तपासणीचा किंवा सल्ल्याचा पर्याय नाही. डॉक्टरांची सुरू असलेली औषधे स्वतःहून बंद करू नका.',
+          h5: 'अपॉइंटमेंट, वेळा आणि तपासणी शुल्क',
+          p5: 'क्लिनिक सोमवार ते शनिवार सकाळी ८:०० ते रात्री १०:०० पर्यंत सुरू असते आणि दर रविवारी बंद असते (साप्ताहिक सुट्टी). नियमित तपासणी शुल्क ₹२०० आहे; इतर उपचारांचा खर्च तपासणीनंतर निश्चित केला जातो. क्लिनिककडून पुष्टी मिळेपर्यंत अपॉइंटमेंट अंतिम मानली जात नाही.',
+          h6: 'संपर्क',
+          p6: 'साई आयुर्वेद चिकित्सालय<br>२६, टागोर नगर, भास्कर मार्केट जवळ, जळगाव, महाराष्ट्र, भारत<br>वेळ: सोम–शनि, स. ८:०० – रा. १०:०० (रविवार बंद)<br>फोन / WhatsApp: +91 93569 66488<br>ईमेल: vikaspatil1966@gmail.com',
+          note: 'हे गोपनीयता व अस्वीकरणाचे प्रारंभिक पृष्ठ आहे. सार्वजनिक वापरापूर्वी लागू वैद्यकीय व टेलीमेडिसिन नियमांनुसार त्याची पडताळणी करावी.',
+          footerName: 'साई आयुर्वेद चिकित्सालय',
+          homeLink: 'मुख्य पान'
+        },
+        hi: {
+          brandName: 'साई आयुर्वेद',
+          brandSub: 'चिकित्सालय · जलगांव',
+          backHome: 'वेबसाइट पर वापस जाएं',
+          eyebrow: 'महत्वपूर्ण जानकारी',
+          title: 'गोपनीयता एवं चिकित्सा अस्वीकरण',
+          h1: 'वेबसाइट और अपॉइंटमेंट अनुरोध',
+          p1: 'यह एक स्टैटिक सूचनात्मक वेबसाइट है। इसमें कोई रोगी खाता, मेडिकल डेटाबेस या ऑनलाइन भुगतान प्रणाली नहीं है। अपॉइंटमेंट फॉर्म केवल WhatsApp संदेश तैयार करता है और वेबसाइट डेटा सेव नहीं करती। केवल आपकी चुनी हुई भाषा ब्राउज़र में सहेजी जाती है।',
+          h2: 'कौन सी जानकारी साझा न करें',
+          p2: 'कृपया वेबसाइट के FAQ सहायक या अपॉइंटमेंट फॉर्म में मेडिकल रिपोर्ट, प्रिस्क्रिप्शन, पहचान दस्तावेज या संवेदनशील स्वास्थ्य विवरण न भेजें।',
+          h3: 'स्वचालित FAQ सहायक',
+          p3: '24/7 सहायक केवल सामान्य जानकारी के लिए एक नियम-आधारित टूल है। यह डॉक्टर नहीं है, निदान या दवाएं नहीं बता सकता और आपातकालीन सेवा नहीं है।',
+          h4: 'चिकित्सा अस्वीकरण',
+          p4: 'वेबसाइट की सामग्री केवल सामान्य स्वास्थ्य शिक्षा के लिए है और योग्य चिकित्सक की प्रत्यक्ष जांच का विकल्प नहीं है। वेबसाइट के आधार पर अपनी नियमित दवाएं बंद न करें।',
+          h5: 'अपॉइंटमेंट, समय और परामर्श शुल्क',
+          p5: 'क्लिनिक सोमवार से शनिवार सुबह 8:00 से रात 10:00 बजे तक खुला रहता है और हर रविवार बंद रहता है (साप्ताहिक अवकाश)। मानक परामर्श शुल्क ₹200 है; अन्य प्रक्रियाओं का शुल्क जांच के बाद तय किया जाता है। क्लिनिक की पुष्टि के बाद ही अपॉइंटमेंट पक्का माना जाता है।',
+          h6: 'संपर्क',
+          p6: 'साई आयुर्वेद चिकित्सालय<br>26, टैगोर नगर, भास्कर मार्केट के पास, जलगांव, महाराष्ट्र, भारत<br>समय: सोम–शनि, सुबह 8:00 – रात 10:00 (रविवार बंद)<br>फोन / WhatsApp: +91 93569 66488<br>ईमेल: vikaspatil1966@gmail.com',
+          note: 'यह प्रारंभिक गोपनीयता व अस्वीकरण पृष्ठ है। सार्वजनिक उपयोग से पहले लागू चिकित्सा और टेलीमेडिसिन नियमों के अनुसार इसकी समीक्षा करें।',
+          footerName: 'साई आयुर्वेद चिकित्सालय',
+          homeLink: 'मुख्य पृष्ठ'
+        }
+      };
+
+      function applyLang(lang) {
+        if (!dict[lang]) lang = 'en';
+        const d = dict[lang];
+        document.documentElement.lang = lang;
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const k = el.getAttribute('data-i18n');
+          if (d[k] !== undefined) el.textContent = d[k];
+        });
+        document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+          const k = el.getAttribute('data-i18n-html');
+          if (d[k] !== undefined) el.innerHTML = d[k];
+        });
+        document.querySelectorAll('.lang-btn').forEach((btn) => {
+          btn.classList.toggle('active', btn.dataset.lang === lang);
+        });
+        try { localStorage.setItem(STORAGE_KEY, lang); } catch (_) {}
+      }
+
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        btn.addEventListener('click', () => applyLang(btn.dataset.lang));
+      });
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+      let initial = 'en';
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved && dict[saved]) initial = saved;
+      } catch (_) {}
+      applyLang(initial);
+    })();
+  </script>
+</body>
+</html>
